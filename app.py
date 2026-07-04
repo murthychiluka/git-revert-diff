@@ -20,5 +20,6 @@ def main():
     print(f"\nEven numbers from 1 to {number}:")
     print(evens)
 
+
 if __name__ == "__main__":
     main()
